@@ -1,0 +1,5 @@
+matplotlib==3.10.8
+numpy==2.4.4
+opencv_python==4.13.0.92
+skimage==0.0
+tensorflow==2.21.0
